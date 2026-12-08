@@ -12,7 +12,7 @@ const ImplantesDentales = () => {
     {
       title: 'Implante Unitario',
       description: 'Sustitución de un único diente perdido con corona individual.',
-      features: ['Aspecto natural', 'No daña dientes adyacentes', 'Durabilidad vitalicia'],
+      features: ['Aspecto natural', 'No requiere tallar dientes adyacentes', 'Duración ligada al cuidado y mantenimiento'],
     },
     {
       title: 'Puente sobre Implantes',
@@ -21,8 +21,8 @@ const ImplantesDentales = () => {
     },
     {
       title: 'All-on-4™',
-      description: 'Arcada completa sobre 4 implantes estratégicamente ubicados. Dientes fijos en un solo día.',
-      features: ['Dientes fijos en el día', 'Sin injertos de hueso', 'Ideal para edentulismo total'],
+      description: 'Arcada completa sobre 4 implantes planificados según la anatomía. La carga inmediata solo es posible en casos seleccionados.',
+      features: ['Provisional fijo en casos seleccionados', 'Puede evitar injertos en algunos casos', 'Opción para arcada completa'],
     },
     {
       title: 'Carga Inmediata',
@@ -96,8 +96,8 @@ const ImplantesDentales = () => {
   return (
     <Layout>
       <SEOHead
-        title="Implantes Dentales en Málaga | Clínica Dental Bocaboca"
-        description="Implantes dentales en Málaga con estudio 3D y plan personalizado. Conoce las opciones, fases y factores del precio. Solicita una valoración en Bocaboca."
+        title="Guía de implantes dentales: tipos, fases y cuidados | Bocaboca"
+        description="Guía de implantes dentales: tipos, planificación, cirugía, recuperación, mantenimiento y factores que influyen en el presupuesto. Información de Bocaboca."
         canonical="/implantes-dentales"
         structuredData={[
           {
@@ -148,7 +148,7 @@ const ImplantesDentales = () => {
                 Especialidad Principal
               </span>
               <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
-                Implantes Dentales en Málaga
+                Guía de implantes dentales: tipos, fases y cuidados
               </h1>
               <p className="text-lg md:text-xl text-primary-foreground/90 mb-8 leading-relaxed">
                 Recupera dientes perdidos con un plan de implantes adaptado a tu caso. Estudiamos el
