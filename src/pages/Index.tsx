@@ -1,5 +1,6 @@
 import Layout from '@/components/layout/Layout';
 import Hero from '@/components/home/Hero';
+import MalagaImplantConsultation from '@/components/home/MalagaImplantConsultation';
 import Services from '@/components/home/Services';
 import ImplantesHighlights from '@/components/home/ImplantesHighlights';
 import WhyChooseUs from '@/components/home/WhyChooseUs';
@@ -96,13 +97,14 @@ const Index = () => {
     <Layout>
       <SEOHead
         title="Implantes Dentales en Málaga | Bocaboca Clínicas Dentales"
-        description="Especialistas en implantes dentales en Málaga con planificación digital 3D y valoración personalizada. Conoce nuestras clínicas o llama al 951 178 110."
+        description="Implantes dentales en Málaga: valoración individual, diagnóstico 3D y opciones de tratamiento en las tres clínicas Bocaboca. Pide cita: 951 178 110."
         canonical="/"
         structuredData={[websiteSchema, dentistSchema]}
       />
       <Hero />
       <Services />
       <ImplantesHighlights />
+      <MalagaImplantConsultation />
       <WhyChooseUs />
       <Team />
       <Testimonials />

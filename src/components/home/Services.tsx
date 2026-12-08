@@ -12,7 +12,7 @@ const Services = () => {
     {
       icon: Zap,
       title: 'Implantes en el Día',
-      description: 'Técnicas de carga inmediata para que salgas de la clínica con dientes fijos.',
+      description: 'En casos seleccionados puede colocarse una prótesis provisional fija el día de la cirugía.',
     },
     {
       icon: Heart,
@@ -62,9 +62,9 @@ const Services = () => {
               Especialistas en Implantes Dentales en Málaga
             </h2>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8">
-              Los implantes dentales son la solución más avanzada y duradera para reemplazar 
-              dientes perdidos. En nuestra clínica de Málaga ofrecemos tratamientos personalizados 
-              con la tecnología más innovadora del sector.
+              Los implantes dentales son una opción para reemplazar dientes perdidos. En nuestras tres
+              clínicas de Málaga estudiamos cada caso antes de recomendar un tratamiento y explicamos
+              las alternativas, los cuidados y el seguimiento necesario.
             </p>
 
             {/* Features Grid */}
@@ -107,13 +107,13 @@ const Services = () => {
               {
                 href: '/implantes-all-on-4',
                 title: 'Implantes All-on-4™',
-                description: 'Rehabilitación completa con solo 4 implantes y dientes fijos en el día.',
+                description: 'Rehabilitación de arcada completa con cuatro implantes; provisional fijo cuando esté indicado.',
                 anchor: 'Ver tratamiento All-on-4 en Málaga',
               },
               {
                 href: '/implantes-cigomaticos',
                 title: 'Implantes Cigomáticos',
-                description: 'Solución para pacientes con atrofia ósea severa sin necesidad de injertos.',
+                description: 'Alternativa para determinadas atrofias óseas severas, según valoración clínica.',
                 anchor: 'Ver implantes cigomáticos en Málaga',
               },
               {
